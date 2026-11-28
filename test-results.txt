@@ -1,0 +1,10 @@
+test_empty_file (test_file_protection.ProtectionTests.test_empty_file) ... ok
+test_no_overwrite (test_file_protection.ProtectionTests.test_no_overwrite) ... ok
+test_round_trip (test_file_protection.ProtectionTests.test_round_trip) ... ok
+test_tampering (test_file_protection.ProtectionTests.test_tampering) ... ok
+test_wrong_key (test_file_protection.ProtectionTests.test_wrong_key) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
